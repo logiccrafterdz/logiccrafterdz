@@ -1,0 +1,45 @@
+name: Build Profile HUD
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile.config.json"
+      - "scripts/build_profile.py"
+      - ".github/workflows/build-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate SVGs from live GitHub data
+        env:
+          # Optional: add a PROFILE_TOKEN secret (classic PAT, scope read:user) to also count private contributions.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python scripts/build_profile.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.svg achievements.svg card-*.svg
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore(hud): sync live stats [skip ci]"
+          git push

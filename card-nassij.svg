@@ -1,0 +1,40 @@
+<svg width="400" height="130" viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg">
+  <title>nassij: Arabic PDF-to-DOCX converter with cryptographic integrity checks (Merkle proofs). (Python, 2 stars)</title>
+  <style>
+    .bg { fill: #0d1117; }
+    .text-title { font-family: 'Consolas', 'Courier New', monospace; font-size: 16px; font-weight: bold; fill: #b5e48c; }
+    .text-desc { font-family: 'Consolas', 'Courier New', monospace; font-size: 12px; fill: #c9d1d9; }
+    .text-tier { font-family: 'Consolas', 'Courier New', monospace; font-size: 10px; font-weight: bold; fill: #0d1117; }
+    .text-stats { font-family: 'Consolas', 'Courier New', monospace; font-size: 12px; font-weight: bold; fill: #52b69a; }
+    .pixel { shape-rendering: crispEdges; }
+    .glow { filter: drop-shadow(0 0 4px #b5e48c); }
+  </style>
+
+  <rect class="bg pixel" width="400" height="130" />
+  <path class="pixel" fill="#b5e48c" fill-opacity="0.8" d="M 4 0 H 396 V 4 H 400 V 126 H 396 V 130 H 4 V 126 H 0 V 4 H 4 Z"/>
+  <path class="pixel" fill="#52b69a" fill-opacity="0.4" d="M 6 2 H 394 V 4 H 396 V 126 H 394 V 128 H 6 V 126 H 4 V 4 H 6 Z"/>
+  <path class="bg pixel" d="M 6 4 H 394 V 126 H 6 Z"/>
+
+  <g transform="translate(15, 15) scale(2)" class="pixel">
+    <rect x="0" y="0" width="8" height="2" fill="#b5e48c"/><rect x="1" y="2" width="6" height="5" fill="#b5e48c"/>
+    <rect x="0" y="7" width="8" height="1" fill="#b5e48c"/><rect x="2" y="3" width="4" height="1" fill="#0d1117"/>
+    <rect x="2" y="5" width="3" height="1" fill="#0d1117"/>
+  </g>
+  <text x="40" y="27" class="text-title glow">NASSIJ</text>
+
+  <text x="15" y="55" class="text-desc">Arabic PDF-to-DOCX converter with</text>
+  <text x="15" y="70" class="text-desc">cryptographic integrity checks</text>
+  <text x="15" y="85" class="text-desc">(Merkle proofs).</text>
+
+  <rect x="15" y="105" width="8" height="8" fill="#3572A5" class="pixel"/>
+  <text x="28" y="113" class="text-desc">Python</text>
+  <g transform="translate(85, 104)" class="pixel">
+    <path d="M4 0h1v3h3v1H5v3H4V4H1V3h3V0z" fill="#52b69a"/>
+  </g>
+  <text x="97" y="113" class="text-stats">2</text>
+
+  <g transform="translate(300, 102)" class="pixel">
+    <rect x="0" y="0" width="85" height="15" fill="#b5e48c" />
+    <text x="42.5" y="11" class="text-tier" text-anchor="middle">EPIC</text>
+  </g>
+</svg>

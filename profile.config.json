@@ -1,0 +1,68 @@
+{
+  "user": "logiccrafterdz",
+  "exclude_languages": [
+    "HTML",
+    "CSS",
+    "Jupyter Notebook",
+    "Makefile",
+    "Dockerfile",
+    "Shell"
+  ],
+  "language_aliases": {
+    "Solidity": "Rust / Solidity",
+    "Rust": "Rust / Solidity"
+  },
+  "ranks": {
+    "stars": {
+      "S": 100,
+      "A": 25,
+      "B": 5
+    },
+    "commits": {
+      "S": 2000,
+      "A": 500,
+      "B": 100
+    },
+    "repos": {
+      "S": 30,
+      "A": 15,
+      "B": 5
+    },
+    "followers": {
+      "S": 100,
+      "A": 25,
+      "B": 10
+    }
+  },
+  "cards": [
+    {
+      "repo": "SODS-Protocol",
+      "file": "card-sods.svg",
+      "tier": "LEGENDARY",
+      "theme": "gold",
+      "icon": "diamond"
+    },
+    {
+      "repo": "nassij",
+      "file": "card-nassij.svg",
+      "tier": "EPIC",
+      "theme": "lime",
+      "icon": "scroll",
+      "description": "Arabic PDF-to-DOCX converter with cryptographic integrity checks (Merkle proofs)."
+    },
+    {
+      "repo": "Argus",
+      "file": "card-argus.svg",
+      "tier": "RARE",
+      "theme": "cyan",
+      "icon": "eye"
+    },
+    {
+      "repo": "CausalVerify",
+      "file": "card-causal.svg",
+      "tier": "EPIC",
+      "theme": "pink",
+      "icon": "sword"
+    }
+  ]
+}
