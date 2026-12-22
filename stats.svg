@@ -21,7 +21,7 @@
   <rect class="border-cyan pixel" x="250" y="10" width="300" height="2" />
   <rect class="border-cyan pixel" x="250" y="38" width="300" height="2" />
   <text x="400" y="30" class="text-title" text-anchor="middle">PLAYER DATABANKS (STATS)</text>
-  <text x="400" y="56" class="text-sub" text-anchor="middle">LAST 12 MONTHS // SYNCED 2026-12-21</text>
+  <text x="400" y="56" class="text-sub" text-anchor="middle">LAST 12 MONTHS // SYNCED 2026-12-22</text>
 
   <g transform="translate(40, 70)">
     <rect class="border-dark pixel" x="0" y="0" width="340" height="130" />
@@ -59,7 +59,7 @@
       <path fill="#f15bb5" class="pixel" d="M 4 0 h 2 v 2 h 2 v 2 h 2 v 4 h -2 v 2 h -2 v 2 h -4 v -2 h -2 v -2 h -2 v -4 h 2 v -2 h 2 z"/>
       <path fill="#ffbd2e" class="pixel" d="M 5 4 h 2 v 2 h 2 v 2 h -2 v 2 h -4 v -2 h -2 v -2 h 2 z"/>
     </g>
-    <text x="135" y="25" class="text-label">SURVIVAL STREAK: <tspan class="text-accent">7 DAYS</tspan> // <tspan class="text-accent">3,059</tspan> CONTRIBUTIONS</text>
+    <text x="135" y="25" class="text-label">SURVIVAL STREAK: <tspan class="text-accent">0 DAYS</tspan> // <tspan class="text-accent">3,059</tspan> CONTRIBUTIONS</text>
   </g>
 
   <rect class="pixel" width="800" height="10" fill="#ffffff" opacity="0.05" style="animation: scanline 8s linear infinite;" />
