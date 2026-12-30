@@ -1,5 +1,5 @@
 <svg width="400" height="130" viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg">
-  <title>Argus: A collection of professional MetaTrader 5 (MQL5) trading strategies and Expert Advisors. (Python, 21 stars)</title>
+  <title>Argus: A collection of professional MetaTrader 5 (MQL5) trading strategies and Expert Advisors. (Python, 22 stars)</title>
   <style>
     .bg { fill: #0d1117; }
     .text-title { font-family: 'Consolas', 'Courier New', monospace; font-size: 16px; font-weight: bold; fill: #00f5d4; }
@@ -30,7 +30,7 @@
   <g transform="translate(85, 104)" class="pixel">
     <path d="M4 0h1v3h3v1H5v3H4V4H1V3h3V0z" fill="#4cc9f0"/>
   </g>
-  <text x="97" y="113" class="text-stats">21</text>
+  <text x="97" y="113" class="text-stats">22</text>
 
   <g transform="translate(300, 102)" class="pixel">
     <rect x="0" y="0" width="85" height="15" fill="#00f5d4" />
